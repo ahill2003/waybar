@@ -1,0 +1,224 @@
+@define-color border_color rgba(255,255, 225, .3);
+@define-color text_color rgba(255,255, 225, 1);
+@define-color background_hover rgba(0, 0, 0, 0.7);
+@define-color background_base rgba(0, 0, 0, 0.3);
+@define-color menu_background rgba(0, 0, 0, .8);
+@define-color menu_text rgba(255,255, 225, .7);
+
+
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 14px;
+}
+
+
+/************************************************************************************************************/
+/*                                          BAR SETTINGS                                                    */
+/************************************************************************************************************/
+window#waybar {
+    background-color: transparent;
+}
+
+
+/************************************************************************************************************/
+/*                                       WORKSPACE BUTTON SETTINGS                                          */
+/************************************************************************************************************/
+
+button {
+    /* Use box-shadow instead of border so the text isn't offset */
+    transition: none;
+    box-shadow: inherit;
+    text-shadow: inherit;
+}
+
+#workspaces button {
+    color: @text_color;
+}
+
+#workspaces button:hover {
+    background: @background_hover;
+    border: @border_color;
+    border-radius: 4px;
+}
+
+#workspaces button.focused {
+    background-color: #64727D;
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#workspaces button:last-child {
+    border-radius: 4 4 30px 4px;
+}
+
+
+/************************************************************************************************************/
+/*                                        SPACING AND BORDER SETTINGS                                       */
+/************************************************************************************************************/
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#tray,
+#idle_inhibitor,
+#scratchpad,
+#custom-power,
+#power-profiles-daemon,
+#mpd {
+    padding: 0 10px;
+}
+
+/*Hover*/
+#clock:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#disk:hover,
+#temperature:hover,
+#backlight:hover,
+#network:hover,
+#wireplumber:hover,
+#custom-media:hover,
+#idle_inhibitor:hover,
+#scratchpad:hover,
+#power-profiles-daemon:hover,
+#custom-power:hover,
+#custom-dualsense:hover,
+#tray > .active:hover,
+#mpd:hover {
+    border-radius: 4px;
+}
+
+
+.modules-left {
+    border-bottom: 2px solid @border_color;
+    border-right: 2px solid @border_color;
+    border-radius: 0 0 30px 0px;
+}
+
+
+#custom-applauncher{
+    border-bottom: 2pt solid @border_color;
+    border-left: 2pt solid @border_color;
+    border-right: 2pt solid @border_color;
+    border-radius: 0 0 30px 30px;
+    padding: 0 30px;
+}
+
+#custom-applauncher:hover {
+    border-radius: 4px 4px 30px 30px;
+}
+
+
+
+.modules-right {
+    border-bottom: 2px solid @border_color;
+    border-left: 2px solid @border_color;
+    border-radius: 0 0 0px 30px;
+}
+
+#pulseaudio {
+    border-radius: 0 0 0px 30px;
+}
+#pulseaudio:hover{
+    border-radius: 4px 4px 4px 30px;
+}
+
+#workspaces {
+    border-radius: 0 0 30px 0;
+}
+
+
+
+/************************************************************************************************************/
+/*                                                    COLOR THEMES                                          */
+/************************************************************************************************************/
+
+/*Static*/
+#workspaces,
+#clock,
+#battery,
+#cpu,
+#memory,
+#disk,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media,
+#tray,
+#idle_inhibitor,
+#scratchpad,
+#power-profiles-daemon,
+#custom-dualsense,
+#custom-applauncher,
+#custom-power,
+#mpd {
+    color: @text_color;
+    background-color: @background_base
+}
+
+/*Hover*/
+#clock:hover,
+#battery:hover,
+#cpu:hover,
+#memory:hover,
+#disk:hover,
+#temperature:hover,
+#backlight:hover,
+#network:hover,
+#pulseaudio:hover,
+#wireplumber:hover,
+#custom-media:hover,
+#idle_inhibitor:hover,
+#scratchpad:hover,
+#power-profiles-daemon:hover,
+#custom-power:hover,
+#custom-applauncher:hover,
+#custom-dualsense:hover,
+#tray > .active:hover,
+#mpd:hover {
+    background-color: @background_hover;
+}
+
+
+
+
+/************************************************************************************************************/
+/*                                                    POWER MENU SETTINGS                                   */
+/************************************************************************************************************/
+#custom-power {
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+menu {
+    border-radius: 15px;
+    background: @menu_background;
+    color: @menu_text;
+}
+
+menuitem {
+    border-radius: 15px;
+}
+
+
+
+
+
+
+
+
+
+
